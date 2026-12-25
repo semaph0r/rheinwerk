@@ -1,8 +1,22 @@
 # Änderungsprotokoll – Rheinwerk Bootssimulator
 
-Aktuelle Version: **0.14.0**
+Aktuelle Version: **0.15.0**
 
 Versionierung nach Semantic Versioning (vor 1.0: zweite Stelle = neue Funktionsrunde, dritte Stelle = Korrekturen).
+
+## 0.15.0 – Ölschaden-Einsatz: THW, Feuerwehr, WSP-Sperrung, Polizeihubschrauber; Einsatzhörner nur bei Bedarf
+_2026-11-29_
+
+- Neues Schadensereignis „Ölschaden“: Frachtschiff verliert Gasöl (Grundberührung/Bunkerleitung), geht vor Anker; Ölfilm treibt mit Strömung und Wind, breitet sich aus, schillert und strandet am Ufer
+- Wasserschutzpolizei sperrt den Rhein: Talfahrt geht oberhalb, Bergfahrt unterhalb der Sperrstelle vor Anker (Talfahrer drehen gegen den Strom auf, Ankerball/Ankerlicht); WSP Koblenz 1 hält die Sperrstelle, WSP Koblenz 2 sichert die Einsatzstelle; Durchsage und ggf. Anzeige bei Einfahrt in den Sperrbereich (§ 1.22 RheinSchPV)
+- Feuerwehr Koblenz rückt über Land aus (HLF 20, WLF mit Abrollbehälter Öl): Sofortsperre am Ufer und Ölbindemittel; das Feuerlöschboot sichert zusätzlich den Havaristen
+- THW OV Koblenz, Fachgruppe Ölschaden: MTW, LKW mit Ladekran und Anhänger Ölsperre; Sperre wird am Ufer vorgestreckt, Skimmer mit Pumpe und Auffangbehältern saugt das Öl in der Ufertasche ab
+- THW OV Lahnstein, Fachgruppe Wassergefahren: Mehrzweckarbeitsboot läuft aus dem Hafen Lahnstein aus, zieht die Ölsperre schräg in den Strom, verankert sie und versorgt den Havaristen vor Anker – oder ein Schubboot verholt den Havaristen zur Liegestelle
+- Ölsperre als physikalisches Seil: die Strömung drückt sie zur Kettenlinie, Ölflecken gleiten an ihr entlang zur Ufertasche, einzelne gehen unter der Sperre durch; das eigene Boot stößt an der Sperre an
+- Polizeihubschrauber EC 135 „Sperber 1“ (D-HRPA, Koblenz-Winningen) kreist über der Einsatzstelle und meldet die Ausdehnung des Ölfilms (abschaltbar unter Verkehr)
+- Einsatzhörner nur noch bei Gefahr in Verzug (Brand, Person im Wasser, medizinischer Notfall, starker Wassereinbruch, Anhalten/Verfolgung) und nur, wenn vor dem Fahrzeug jemand Platz machen muss – sonst nur Blaulicht; an Land kurze Stöße statt Dauerton
+- Einsatzhörner am Blaulicht des jeweiligen Fahrzeugs verortet, mit deutlichem Pegelabfall und Luftdämpfung über die Entfernung; Hubschrauber und Pumpe ebenfalls räumlich hörbar
+- Gefahren-Menü: „Ölschaden mit Ölwehr-Einsatz“ zufällig oder sofort auslösbar
 
 ## 0.14.0 – Neuronale Sprachausgabe (Piper) mit Funk- und Megafonklang
 _2026-11-25_
